@@ -22,6 +22,7 @@ I am also looking for self-motivated PhD students, research interns, and visitin
 ### ⚡️ News
 
 <div class="news-feed" markdown="0">
+  <div class="news-item"><span class="news-date">2026.12</span><div class="news-body"><span class="news-pin">📌</span> Our work <i>"History-Aware Adaptive Descent for Domain Incremental Dataset Distillation"</i> is accepted by <b>AAAI 2027</b>! 🎉 Congrats to Haozhi!</div></div>
   <div class="news-item"><span class="news-date">2026.12</span><div class="news-body"><span class="news-pin">📌</span> Our work <i>"UPINet: Unlocking the Potential of Images Guidance for Point Cloud Completion"</i> is accepted by <b>Knowledge-Based Systems</b>! 🎉 Thanks Moyun!</div></div>
   <div class="news-item"><span class="news-date">2026.11</span><div class="news-body"><span class="news-pin">📌</span> Our <b>IJCV</b> Special Issue <i>Generative AI in the Real World: Fairness, Privacy, and Safety</i>, co-edited with <b>Prof Joey Tianyi Zhou</b>, <b>Prof Shin’ichi Satoh</b>, <b>Prof Marcello Pelillo</b> and <b>Prof Ismail Ben Ayed</b>, is now open for submissions! Deadline: 1 May 2027. <a href="https://link.springer.com/collections/dahdaeecji">Link</a></div></div>
   <div class="news-item"><span class="news-date">2026.11</span><div class="news-body"><span class="news-pin">📌</span> Our work "More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation" is posted online! <a href="https://arxiv.org/abs/2611.29339">Paper</a></div></div>
@@ -118,6 +119,14 @@ For the full list, please refer to my Google Scholar page: <a href="https://scho
 <hr style="clear: both; border: none; border-top: 2px dashed #bbb; margin: 2.5em 0;" />
 
 **Data-centric Efficiency**
+
+<div class="publication-container">
+  <div>
+    <span style="color: #063d2b; font-weight: bold">[AAAI 2027]</span> History-Aware Adaptive Descent for Domain Incremental Dataset Distillation.
+ <br>
+    Haozhi Shi, Weiying Xie, <strong style="color:#063d2b;">Xin Zhang</strong>, Yuqi Jia, Xiaoyu Chen.
+  </div>
+</div>
 
 <div class="publication-container">
   <div>
